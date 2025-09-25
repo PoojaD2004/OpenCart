@@ -1,0 +1,10 @@
+2025-09-25 14:14:00 [main] INFO  TC001_AccountRegistrationTest - TestCase Started
+2025-09-25 14:14:01 [main] INFO  TC001_AccountRegistrationTest - click on register
+2025-09-25 14:14:01 [main] INFO  TC001_AccountRegistrationTest - Information Entered
+2025-09-25 14:14:03 [main] INFO  TC001_AccountRegistrationTest - Validating message
+2025-09-25 14:14:03 [main] INFO  TC001_AccountRegistrationTest - Test Ended.....
+2025-09-25 14:16:16 [main] INFO  TC001_AccountRegistrationTest - TestCase Started
+2025-09-25 14:16:17 [main] INFO  TC001_AccountRegistrationTest - click on register
+2025-09-25 14:16:17 [main] INFO  TC001_AccountRegistrationTest - Information Entered
+2025-09-25 14:16:20 [main] INFO  TC001_AccountRegistrationTest - Validating message
+2025-09-25 14:16:20 [main] INFO  TC001_AccountRegistrationTest - Test Ended.....
